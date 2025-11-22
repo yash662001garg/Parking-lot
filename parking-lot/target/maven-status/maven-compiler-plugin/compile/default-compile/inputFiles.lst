@@ -1,0 +1,13 @@
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/repository/ParkingTransactionRepository.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/model/ParkingSpot.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/service/ParkingService.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/model/ParkingTransaction.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/service/AllocationService.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/repository/ParkingSpotRepository.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/model/Vehicle.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/SmartParkingApplication.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/dto/ExitRequest.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/controller/ParkingController.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/model/VehicleType.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/dto/EntryRequest.java
+/Users/yash/Downloads/smart-parking-backend-nolombok/src/main/java/com/example/parking/repository/VehicleRepository.java

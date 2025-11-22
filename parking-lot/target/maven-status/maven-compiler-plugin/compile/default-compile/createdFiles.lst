@@ -1,0 +1,13 @@
+com/example/parking/SmartParkingApplication.class
+com/example/parking/model/ParkingSpot.class
+com/example/parking/repository/ParkingTransactionRepository.class
+com/example/parking/controller/ParkingController.class
+com/example/parking/repository/ParkingSpotRepository.class
+com/example/parking/dto/ExitRequest.class
+com/example/parking/model/ParkingTransaction.class
+com/example/parking/service/AllocationService.class
+com/example/parking/service/ParkingService.class
+com/example/parking/model/Vehicle.class
+com/example/parking/repository/VehicleRepository.class
+com/example/parking/dto/EntryRequest.class
+com/example/parking/model/VehicleType.class
